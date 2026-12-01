@@ -1,12 +1,12 @@
 {
   "product": "STARLIT",
-  "version": "1.1.1",
-  "tag": "v1.1.1",
+  "version": "1.1.2",
+  "tag": "v1.1.2",
   "installer_url": "https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Setup.exe",
-  "installer_sha256": "fe8763a0b6b6cfc95b5586dfa171e52a503b75f98609b5d2a0f28da7bc1f5877",
-  "installer_size": 1426432,
+  "installer_sha256": "2e3c48297b5d4c45ee509239b681e611213e651346081f4910649164db17c023",
+  "installer_size": 1426944,
   "url": "https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Extension.zip",
-  "notes": "Fixes automatic Night Sky Horizon brand block and white/gold label styling on fresh Revit startup, tab switch, and pyRevit reload.",
-  "sha256": "620cdec6d35dc8990c1abef494c0d3573de62f5440f88a1fc6b9434ef8780d42",
-  "size": 1352980
+  "notes": "Adaptive STARLIT tab: matches Revit Light theme (#F5F5F5) with Inverted White Monolith logo & 23 navy/gold vector icons, and auto-switches to Night Sky Horizon on Dark Revit.",
+  "sha256": "25252be2d01402ac597f612628cc5bbe97c1fdec09ec23e4316a5795c7c088f3",
+  "size": 1353348
 }
