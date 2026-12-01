@@ -1,0 +1,72 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>STARLIT · Productivity Tools for Autodesk Revit</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <style>
+    :root{--bg:#070A14;--sky:#10172D;--card:#0D1325;--line:#232C4A;--gold:#D4AF37;--gold2:#F4D47A;--fg:#F2F5FC;--muted:#9CA6C2;}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:var(--fg);
+      background:radial-gradient(circle at 22% 14%, #1A2444 0%, var(--bg) 56%);display:flex;align-items:center;justify-content:center;padding:32px}
+    .wrap{width:100%;max-width:740px;background:linear-gradient(180deg,var(--sky),var(--card));border:1px solid var(--line);
+      border-top:2px solid var(--gold);border-radius:14px;padding:40px 36px;box-shadow:0 28px 80px rgba(0,0,0,.55)}
+    .hero{display:flex;align-items:center;gap:24px;margin-bottom:28px}
+    .mark{width:84px;height:84px;filter:drop-shadow(0 0 18px rgba(242,198,88,.45))}
+    .wm{height:30px;display:block;margin-bottom:8px}
+    .sub{color:var(--gold2);font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+    .desc{color:var(--muted);line-height:1.6;margin:0 0 28px;font-size:15px}
+    .card{background:#090E1D;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:26px}
+    .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+    .ver{font-size:14px;color:var(--gold2);font-weight:600;letter-spacing:.04em}
+    .notes{color:#DCE2F2;font-size:14px;margin:10px 0 0}
+    .sha{font-family:Consolas,monospace;font-size:11.5px;color:var(--muted);margin-top:8px;word-break:break-all}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    a.btn{text-decoration:none;padding:12px 22px;border-radius:8px;font-weight:600;font-size:14px;transition:.15s}
+    a.primary{background:linear-gradient(180deg,#473818,#312610);color:#FFF0C2;border:1px solid var(--gold)}
+    a.primary:hover{background:#52411C}
+    a.ghost{background:#141C35;color:var(--fg);border:1px solid var(--line)}
+    a.ghost:hover{border-color:var(--gold)}
+    .foot{margin-top:24px;padding-top:16px;border-top:1px solid #1C233B;color:#747E9E;font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="hero">
+      <img class="mark" src="assets/starlit-loader.svg" alt="STARLIT">
+      <div>
+        <img class="wm" src="assets/starlit-wordmark-gold.svg" alt="STARLIT">
+        <div class="sub">Autodesk Revit Productivity Suite</div>
+      </div>
+    </div>
+    <p class="desc">Official release and auto-update channel for the STARLIT Revit extension. Offline-safe: STARLIT never phones home beyond an optional daily check and updates only when you click Update.</p>
+    <div class="card">
+      <div class="row">
+        <div class="ver" id="ver">Loading latest release...</div>
+        <div style="color:#747E9E;font-size:12px" id="sz"></div>
+      </div>
+      <div class="notes" id="notes"></div>
+      <div class="sha" id="sha"></div>
+    </div>
+    <div class="actions">
+      <a class="btn primary" id="dl" href="https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Extension.zip">Download STARLIT Extension (.zip)</a>
+      <a class="btn ghost" href="latest.json">latest.json</a>
+      <a class="btn ghost" href="https://github.com/mohamed148307/starlit/releases">All Releases</a>
+    </div>
+    <div class="foot">
+      <span>STARLIT · Heart of light</span>
+      <span>No GitHub account or admin rights required</span>
+    </div>
+  </main>
+  <script>
+    fetch('latest.json?t=' + Date.now()).then(r => r.json()).then(d => {
+      document.getElementById('ver').textContent = 'Version ' + d.version + '  ·  Latest Release';
+      document.getElementById('notes').textContent = d.notes || '';
+      if (d.size) document.getElementById('sz').textContent = (d.size / (1024 * 1024)).toFixed(2) + ' MB';
+      if (d.sha256) document.getElementById('sha').textContent = 'SHA-256: ' + d.sha256;
+      if (d.url) document.getElementById('dl').href = d.url;
+    }).catch(() => { document.getElementById('ver').textContent = 'STARLIT Releases'; });
+  </script>
+</body>
+</html>
