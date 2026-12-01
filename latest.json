@@ -2,8 +2,11 @@
   "product": "STARLIT",
   "version": "1.0.0",
   "tag": "v1.0.0",
+  "installer_url": "https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Setup.exe",
+  "installer_sha256": "2ca13e2fe3c73471871e0f9a258dda73c9d46dbd8cb6e8e2fa63f7aed0cc422c",
+  "installer_size": 3138048,
   "url": "https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Extension.zip",
-  "notes": "STARLIT v1.0.0 clean baseline (includes Revit 2026 ElementId compatibility fixes).",
+  "notes": "STARLIT v1.0.0 clean baseline with per-user Windows installer (STARLIT-Setup.exe) and Revit 2026 ElementId compatibility fixes.",
   "sha256": "4d96e130b84f33a2cbf2ade09410be683f4f5b80f98c644f5e38b8b6557075df",
   "size": 3064407
 }
