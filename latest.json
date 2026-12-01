@@ -1,12 +1,12 @@
 {
   "product": "STARLIT",
-  "version": "1.1.0",
-  "tag": "v1.1.0",
+  "version": "1.1.1",
+  "tag": "v1.1.1",
   "installer_url": "https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Setup.exe",
-  "installer_sha256": "6dda1f6522a313aec66d5ddadf7f5925c3e88fc03d3a11d109f325df26cde8a7",
+  "installer_sha256": "fe8763a0b6b6cfc95b5586dfa171e52a503b75f98609b5d2a0f28da7bc1f5877",
   "installer_size": 1426432,
   "url": "https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Extension.zip",
-  "notes": "Night Sky Horizon full STARLIT tab (all 9 panels unified), Heart of Light brand block, 23 bespoke dark/light vector icons, compacted panel layouts, safe in-Revit Reload, and offline-safe auto-updater.",
-  "sha256": "665af22c8301a73ec3e008a624441dc9be26553f0555f678503e0f5db0ff293d",
-  "size": 1352640
+  "notes": "Fixes automatic Night Sky Horizon brand block and white/gold label styling on fresh Revit startup, tab switch, and pyRevit reload.",
+  "sha256": "620cdec6d35dc8990c1abef494c0d3573de62f5440f88a1fc6b9434ef8780d42",
+  "size": 1352980
 }
