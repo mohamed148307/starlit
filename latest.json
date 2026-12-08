@@ -1,12 +1,44 @@
 {
   "product": "STARLIT",
-  "version": "1.1.2",
-  "tag": "v1.1.2",
+  "schema": 2,
+  "version": "1.2.0",
+  "tag": "v1.2.0-u1.2.0",
   "installer_url": "https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Setup.exe",
-  "installer_sha256": "2e3c48297b5d4c45ee509239b681e611213e651346081f4910649164db17c023",
-  "installer_size": 1426944,
-  "url": "https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Extension.zip",
-  "notes": "Adaptive STARLIT tab: matches Revit Light theme (#F5F5F5) with Inverted White Monolith logo & 23 navy/gold vector icons, and auto-switches to Night Sky Horizon on Dark Revit.",
-  "sha256": "25252be2d01402ac597f612628cc5bbe97c1fdec09ec23e4316a5795c7c088f3",
-  "size": 1353348
+  "installer_sha256": "986c06f10686fb0d35efa82b44d393c29f024a31aa4b200203ed00be909d8957",
+  "installer_size": 38632960,
+  "installer_version": "1.2.0",
+  "url": "https://github.com/mohamed148307/starlit/releases/download/v1.2.0-u1.2.0/STARLIT-Extension.zip",
+  "notes": "STARLIT 1.2.0 + STARLIT UTILITY 1.2.0\n\nOne installer installs everything for the current Windows user (no admin, no git):\n- STARLIT for Revit 1.2.0, Revit 2022 to 2027. New on the tab: PARAMETERS MANAGEMENT, WORKSET ASSIGNER, TPS SYNC and VT management under FILE MANAGEMENT.\n- ANNOTATIONS is now included: its pane docks in Revit and its packs (GA plans, tags, sheets) run from there.\n- STARLIT UTILITY 1.2.0: one app button opens the action wheel (Open Files, Export, Home PC, AI Sessions). It brings its own Python.\n\nLicence: on first use STARLIT asks for your name and email and activates this PC online by itself. The licence renews by itself while the PC goes online from time to time.\n\nUpdates: STARLIT > About & Updates in Revit, or the Utility's own check, offers a new version when one is published.",
+  "sha256": "96e0993e7c69a7f0388ad0fe6ff687bbd2d978a32fb20b920974ce411a1de311",
+  "size": 17211878,
+  "components": {
+    "revit": {
+      "name": "STARLIT for Revit",
+      "version": "1.2.0",
+      "url": "https://github.com/mohamed148307/starlit/releases/download/v1.2.0-u1.2.0/STARLIT-Extension.zip",
+      "sha256": "96e0993e7c69a7f0388ad0fe6ff687bbd2d978a32fb20b920974ce411a1de311",
+      "size": 17211878,
+      "notes": "STARLIT 1.2.0 + STARLIT UTILITY 1.2.0\n\nOne installer installs everything for the current Windows user (no admin, no git):\n- STARLIT for Revit 1.2.0, Revit 2022 to 2027. New on the tab: PARAMETERS MANAGEMENT, WORKSET ASSIGNER, TPS SYNC and VT management under FILE MANAGEMENT.\n- ANNOTATIONS is now included: its pane docks in Revit and its packs (GA plans, tags, sheets) run from there.\n- STARLIT UTILITY 1.2.0: one app button opens the action wheel (Open Files, Export, Home PC, AI Sessions). It brings its own Python.\n\nLicence: on first use STARLIT asks for your name and email and activates this PC online by itself. The licence renews by itself while the PC goes online from time to time.\n\nUpdates: STARLIT > About & Updates in Revit, or the Utility's own check, offers a new version when one is published."
+    },
+    "utility": {
+      "name": "STARLIT UTILITY",
+      "version": "1.2.0",
+      "url": "https://github.com/mohamed148307/starlit/releases/download/v1.2.0-u1.2.0/STARLIT-Utility.zip",
+      "sha256": "511c72f1d4968a00259594d5564ccc25911c9802d18ed5b2db08a81a1ffb6477",
+      "size": 1021356,
+      "notes": "STARLIT 1.2.0 + STARLIT UTILITY 1.2.0\n\nOne installer installs everything for the current Windows user (no admin, no git):\n- STARLIT for Revit 1.2.0, Revit 2022 to 2027. New on the tab: PARAMETERS MANAGEMENT, WORKSET ASSIGNER, TPS SYNC and VT management under FILE MANAGEMENT.\n- ANNOTATIONS is now included: its pane docks in Revit and its packs (GA plans, tags, sheets) run from there.\n- STARLIT UTILITY 1.2.0: one app button opens the action wheel (Open Files, Export, Home PC, AI Sessions). It brings its own Python.\n\nLicence: on first use STARLIT asks for your name and email and activates this PC online by itself. The licence renews by itself while the PC goes online from time to time.\n\nUpdates: STARLIT > About & Updates in Revit, or the Utility's own check, offers a new version when one is published.",
+      "requires": {
+        "runtime": "1.0.0"
+      }
+    },
+    "runtime": {
+      "name": "STARLIT Python runtime",
+      "version": "1.0.0",
+      "url": "https://github.com/mohamed148307/starlit/releases/download/v1.2.0-u1.2.0/STARLIT-Runtime.zip",
+      "sha256": "7c1390ee903f620781fb5cb11a4b6870232816917510ee32f665130d59da4c56",
+      "size": 20282460,
+      "notes": "STARLIT 1.2.0 + STARLIT UTILITY 1.2.0\n\nOne installer installs everything for the current Windows user (no admin, no git):\n- STARLIT for Revit 1.2.0, Revit 2022 to 2027. New on the tab: PARAMETERS MANAGEMENT, WORKSET ASSIGNER, TPS SYNC and VT management under FILE MANAGEMENT.\n- ANNOTATIONS is now included: its pane docks in Revit and its packs (GA plans, tags, sheets) run from there.\n- STARLIT UTILITY 1.2.0: one app button opens the action wheel (Open Files, Export, Home PC, AI Sessions). It brings its own Python.\n\nLicence: on first use STARLIT asks for your name and email and activates this PC online by itself. The licence renews by itself while the PC goes online from time to time.\n\nUpdates: STARLIT > About & Updates in Revit, or the Utility's own check, offers a new version when one is published.",
+      "python": "3.13.15"
+    }
+  }
 }
