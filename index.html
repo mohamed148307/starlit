@@ -58,13 +58,11 @@
       <div class="sha" id="sha"></div>
     </div>
     <div class="actions">
-      <a class="btn primary" id="dl" href="https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Setup.exe">Download STARLIT Installer (STARLIT-Setup.exe)</a>
-      <a class="btn ghost" id="zip" href="https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Extension.zip">Extension .zip</a>
-      <a class="btn ghost" href="latest.json">latest.json</a>
+      <a class="btn primary" id="dl" href="https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Setup.exe">Download STARLIT</a>
     </div>
     <div class="foot">
       <span>STARLIT · Heart of light</span>
-      <span>No GitHub account required · <a href="https://github.com/mohamed148307/starlit/releases" style="color:#9CA6C2">All Releases</a></span>
+      <span>No GitHub account required</span>
     </div>
   </main>
   <script>
@@ -76,7 +74,6 @@
       const sha = d.installer_sha256 || d.sha256;
       if (sha) document.getElementById('sha').textContent = 'Installer SHA-256: ' + sha;
       if (d.installer_url) document.getElementById('dl').href = d.installer_url;
-      if (d.url) document.getElementById('zip').href = d.url;
     }).catch(() => { document.getElementById('ver').textContent = 'STARLIT Releases'; });
   </script>
 </body>
