@@ -1,0 +1,1523 @@
+{
+  "version": "1.2.0",
+  "groups": [
+    {
+      "id": "starlit",
+      "name": "STARLIT",
+      "component": "STARLIT tab",
+      "short": "STARLIT"
+    },
+    {
+      "id": "file-management",
+      "name": "FILE MANAGEMENT",
+      "component": "STARLIT tab",
+      "short": "Files"
+    },
+    {
+      "id": "modelling",
+      "name": "MODELLING",
+      "component": "STARLIT tab",
+      "short": "Modelling"
+    },
+    {
+      "id": "annotation",
+      "name": "ANNOTATION",
+      "component": "STARLIT tab",
+      "short": "Annotation"
+    },
+    {
+      "id": "review",
+      "name": "REVIEW",
+      "component": "STARLIT tab",
+      "short": "Review"
+    },
+    {
+      "id": "coordination",
+      "name": "COORDINATION",
+      "component": "STARLIT tab",
+      "short": "Coordination"
+    },
+    {
+      "id": "auto-print",
+      "name": "AUTO PRINT",
+      "component": "STARLIT tab",
+      "short": "Auto Print"
+    },
+    {
+      "id": "miro",
+      "name": "MIRO",
+      "component": "STARLIT tab",
+      "short": "Miro"
+    },
+    {
+      "id": "automate-views-sheets",
+      "name": "AUTOMATE VIEWS & SHEETS",
+      "component": "STARLIT tab",
+      "short": "Views & Sheets"
+    },
+    {
+      "id": "ai-bridge",
+      "name": "AI BRIDGE",
+      "component": "STARLIT tab",
+      "short": "AI Bridge"
+    },
+    {
+      "id": "annotations-pane",
+      "name": "ANNOTATIONS PANE",
+      "component": "ANNOTATIONS pane",
+      "short": "Annotations Pane"
+    },
+    {
+      "id": "starlit-utility",
+      "name": "STARLIT UTILITY",
+      "component": "STARLIT UTILITY",
+      "short": "Utility Wheel"
+    }
+  ],
+  "ribbon": [
+    {
+      "id": "starlit",
+      "title": "STARLIT",
+      "kind": "brand",
+      "items": [
+        {
+          "type": "brand-button",
+          "id": "starlit-about",
+          "label": "STARLIT"
+        },
+        {
+          "type": "footer-actions",
+          "items": [
+            {
+              "id": "starlit-update",
+              "label": "UPDATE"
+            },
+            {
+              "id": "starlit-reload",
+              "label": "RELOAD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "file-management",
+      "title": "FILE MANAGEMENT",
+      "items": [
+        {
+          "type": "large",
+          "id": "bulk-sync",
+          "label": "Bulk\nSync"
+        },
+        {
+          "type": "large",
+          "id": "bulk-sync-close",
+          "label": "Bulk Sync\n& Close"
+        },
+        {
+          "type": "large",
+          "id": "model-registry",
+          "label": "Model\nRegistry"
+        },
+        {
+          "type": "large",
+          "id": "parameters-management",
+          "label": "PARAMETERS\nMANAGEMENT"
+        },
+        {
+          "type": "stack",
+          "title": "MANAGE",
+          "items": [
+            {
+              "id": "workset-assigner",
+              "label": "WORKSET ASSIGNER"
+            },
+            {
+              "id": "tps-sync",
+              "label": "TPS SYNC"
+            }
+          ]
+        },
+        {
+          "type": "large",
+          "id": "vt-management",
+          "label": "VT\nmanagement"
+        },
+        {
+          "type": "stack",
+          "title": "TOOLS",
+          "items": [
+            {
+              "id": "open-from-excel",
+              "label": "Open from Excel"
+            },
+            {
+              "id": "shortcuts-sync",
+              "label": "Shortcuts Sync"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modelling",
+      "title": "MODELLING",
+      "items": [
+        {
+          "type": "large",
+          "id": "create-worksets",
+          "label": "Create\nWorksets"
+        },
+        {
+          "type": "stack",
+          "title": "Panel Conversion",
+          "items": [
+            {
+              "id": "edit-inplace-panel-manager",
+              "label": "Edit In-Place Panel Manager"
+            },
+            {
+              "id": "inplace-to-family",
+              "label": "In-Place to Family"
+            },
+            {
+              "id": "panel-to-casework",
+              "label": "Panel to Casework"
+            }
+          ]
+        },
+        {
+          "type": "large",
+          "id": "subtract-col-floor",
+          "label": "Subtract Col\nfrom Floor"
+        },
+        {
+          "type": "large",
+          "id": "subtract-col-wall",
+          "label": "Subtract Col\nfrom Wall"
+        }
+      ]
+    },
+    {
+      "id": "annotation",
+      "title": "ANNOTATION",
+      "items": [
+        {
+          "type": "large",
+          "id": "annotations-launch",
+          "label": "ANNOTATIONS"
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "title": "REVIEW",
+      "items": [
+        {
+          "type": "large",
+          "id": "section-box-selection",
+          "label": "Section Box\nAround Selection"
+        }
+      ]
+    },
+    {
+      "id": "coordination",
+      "title": "COORDINATION",
+      "items": [
+        {
+          "type": "large",
+          "id": "comment-plus",
+          "label": "Comment+"
+        },
+        {
+          "type": "large",
+          "id": "navis-clash-focus",
+          "label": "Navis Clash\nFocus"
+        },
+        {
+          "type": "large",
+          "id": "navis-clash-stepper",
+          "label": "Navis Clash\nStepper"
+        },
+        {
+          "type": "large",
+          "id": "navis-bridge-setup",
+          "label": "Navis Bridge\nSetup"
+        }
+      ]
+    },
+    {
+      "id": "auto-print",
+      "title": "AUTO PRINT",
+      "items": [
+        {
+          "type": "stack",
+          "title": "AUTO EXPORT",
+          "items": [
+            {
+              "id": "sheet-sets-builder",
+              "label": "Sheet Sets Builder"
+            },
+            {
+              "id": "printing-map",
+              "label": "Printing Map"
+            },
+            {
+              "id": "auto-print",
+              "label": "Auto Print"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miro",
+      "title": "MIRO",
+      "items": [
+        {
+          "type": "large",
+          "id": "export-sync-miro",
+          "label": "Export\n& Sync"
+        }
+      ]
+    },
+    {
+      "id": "automate-views-sheets",
+      "title": "AUTOMATE VIEWS & SHEETS",
+      "items": [
+        {
+          "type": "stack",
+          "title": "AUTOMATE",
+          "items": [
+            {
+              "id": "view-creation-suite",
+              "label": "View Creation Suite"
+            },
+            {
+              "id": "automate-sheets",
+              "label": "Automate Sheets"
+            },
+            {
+              "id": "sheet-layout-mapper",
+              "label": "Sheet Layout Mapper"
+            }
+          ]
+        },
+        {
+          "type": "large",
+          "id": "copy-sheet-views",
+          "label": "Copy Sheet\nViews"
+        }
+      ]
+    },
+    {
+      "id": "ai-bridge",
+      "title": "AI BRIDGE",
+      "items": [
+        {
+          "type": "large",
+          "id": "mcp-sessions",
+          "label": "MCP\nSessions"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "starlit-about",
+      "name": "STARLIT",
+      "group": "starlit",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/starlit-about.png",
+      "summary": "Opens version info, release notes, updates, and safe reload.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/starlit-about-usage.webp",
+          "video": "",
+          "caption": "STARLIT About & Updates window."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "starlit-update",
+      "name": "Update",
+      "group": "starlit",
+      "component": "STARLIT tab",
+      "stack": "ACTIONS",
+      "icon": "assets/icons/starlit-update.png",
+      "summary": "Checks for new releases, stages updates, and reloads safely.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "starlit-reload",
+      "name": "Reload",
+      "group": "starlit",
+      "component": "STARLIT tab",
+      "stack": "ACTIONS",
+      "icon": "assets/icons/starlit-reload.png",
+      "summary": "Reloads STARLIT in Revit when no tool is busy.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "bulk-sync",
+      "name": "Bulk Sync",
+      "group": "file-management",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/bulk-sync.png",
+      "summary": "Syncs every open workshared model in one go.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "bulk-sync-close",
+      "name": "Bulk Sync & Close",
+      "group": "file-management",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/bulk-sync-close.png",
+      "summary": "Syncs all open workshared models and closes non-active ones.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "model-registry",
+      "name": "Model Registry",
+      "group": "file-management",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/model-registry.png",
+      "summary": "Exports open or linked model paths to an Excel registry.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "parameters-management",
+      "name": "PARAMETERS MANAGEMENT",
+      "group": "file-management",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/parameters-management.png",
+      "summary": "Updates writable Project Information parameters in the current file.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/parameters-management-usage.webp",
+          "video": "",
+          "caption": "Parameters Management window."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "workset-assigner",
+      "name": "WORKSET ASSIGNER",
+      "group": "file-management",
+      "component": "STARLIT tab",
+      "stack": "MANAGE",
+      "icon": "assets/icons/workset-assigner.png",
+      "summary": "Assigns worksets to links, imports, and families by type.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "tps-sync",
+      "name": "TPS SYNC",
+      "group": "file-management",
+      "component": "STARLIT tab",
+      "stack": "MANAGE",
+      "icon": "assets/icons/tps-sync.png",
+      "summary": "Transfers system and family types between project, library, and targets.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/tps-sync-usage.webp",
+          "video": "",
+          "caption": "TPS Sync window for transferring system and family types."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "vt-management",
+      "name": "VT management",
+      "group": "file-management",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/vt-management.png",
+      "summary": "Transfers or purges view templates across registered Revit models.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/vt-management-usage.webp",
+          "video": "",
+          "caption": "VT Management window for view template transfer and purge."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "open-from-excel",
+      "name": "Open from Excel",
+      "group": "file-management",
+      "component": "STARLIT tab",
+      "stack": "TOOLS",
+      "icon": "assets/icons/open-from-excel.png",
+      "summary": "Opens selected registry models as new local copies.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/open-from-excel-usage.webp",
+          "video": "",
+          "caption": "Open Files from Excel window."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "shortcuts-sync",
+      "name": "Shortcuts Sync",
+      "group": "file-management",
+      "component": "STARLIT tab",
+      "stack": "TOOLS",
+      "icon": "assets/icons/shortcuts-sync.png",
+      "summary": "Syncs one master keyboard shortcut set across Revit versions.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "create-worksets",
+      "name": "Create Worksets",
+      "group": "modelling",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/create-worksets.png",
+      "summary": "Creates missing user worksets from an Excel Worksets sheet.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/create-worksets-usage.webp",
+          "video": "",
+          "caption": "Create Worksets from Excel window."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "edit-inplace-panel-manager",
+      "name": "Edit In-Place Panel Manager",
+      "group": "modelling",
+      "component": "STARLIT tab",
+      "stack": "Panel Conversion",
+      "icon": "assets/icons/edit-inplace-panel-manager.png",
+      "summary": "Finds in-place curtain panels and batch-replaces them with families.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/edit-inplace-panel-manager-usage.webp",
+          "video": "",
+          "caption": "Edit In-Place Curtain Panel Manager checklist."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "inplace-to-family",
+      "name": "In-Place to Family",
+      "group": "modelling",
+      "component": "STARLIT tab",
+      "stack": "Panel Conversion",
+      "icon": "assets/icons/inplace-to-family.png",
+      "summary": "Converts selected in-place families into loadable families in place.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "panel-to-casework",
+      "name": "Panel to Casework",
+      "group": "modelling",
+      "component": "STARLIT tab",
+      "stack": "Panel Conversion",
+      "icon": "assets/icons/panel-to-casework.png",
+      "summary": "Converts selected curtain panels or adaptives into Casework families.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/panel-to-casework-usage.webp",
+          "video": "",
+          "caption": "Panel to Casework conversion options."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "subtract-col-floor",
+      "name": "Subtract Col from Floor",
+      "group": "modelling",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/subtract-col-floor.png",
+      "summary": "Cuts intersecting column footprints out of floors or ceilings.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/subtract-col-floor-usage.webp",
+          "video": "",
+          "caption": "Subtract Columns From Floor/Ceiling options."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "subtract-col-wall",
+      "name": "Subtract Col from Wall",
+      "group": "modelling",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/subtract-col-wall.png",
+      "summary": "Finds wall-column clashes and resolves them with splits or openings.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/subtract-col-wall-usage.webp",
+          "video": "",
+          "caption": "Subtract Columns From Wall clash resolver."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "annotations-launch",
+      "name": "ANNOTATIONS",
+      "group": "annotation",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/annotations-launch.png",
+      "summary": "Opens the docked pane with 15 annotation and sheet packs.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/annotations-launch-usage.webp",
+          "video": "",
+          "caption": "Docked ANNOTATIONS pane inside Revit."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "section-box-selection",
+      "name": "Section Box Around Selection",
+      "group": "review",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/section-box-selection.png",
+      "summary": "Fits and aligns the 3D section box around selected elements.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "comment-plus",
+      "name": "Comment+",
+      "group": "coordination",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/comment-plus.png",
+      "summary": "Logs element comments with view snips and highlighted level plans.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "navis-clash-focus",
+      "name": "Navis Clash Focus",
+      "group": "coordination",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/navis-clash-focus.png",
+      "summary": "Highlights live Navisworks clashes on active-model elements.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "navis-clash-stepper",
+      "name": "Navis Clash Stepper",
+      "group": "coordination",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/navis-clash-stepper.png",
+      "summary": "Steps through live Navisworks clashes with 3D section boxing.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "navis-bridge-setup",
+      "name": "Navis Bridge Setup",
+      "group": "coordination",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/navis-bridge-setup.png",
+      "summary": "Checks and installs the Navisworks Live Bridge plugin.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "sheet-sets-builder",
+      "name": "Sheet Sets Builder",
+      "group": "auto-print",
+      "component": "STARLIT tab",
+      "stack": "AUTO EXPORT",
+      "icon": "assets/icons/sheet-sets-builder.png",
+      "summary": "Builds and organizes Revit sheet printing sets.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/sheet-sets-builder-usage.webp",
+          "video": "",
+          "caption": "Sheet Sets Builder window."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "printing-map",
+      "name": "Printing Map",
+      "group": "auto-print",
+      "component": "STARLIT tab",
+      "stack": "AUTO EXPORT",
+      "icon": "assets/icons/printing-map.png",
+      "summary": "Combines Sheet Sets Builder and Workset Mapper in one window.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/printing-map-usage.webp",
+          "video": "",
+          "caption": "Printing Map combining Sheet Sets Builder and Workset Mapper."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "auto-print",
+      "name": "Auto Print",
+      "group": "auto-print",
+      "component": "STARLIT tab",
+      "stack": "AUTO EXPORT",
+      "icon": "assets/icons/auto-print.png",
+      "summary": "Opens registry models and exports sheet sets to PDF and DWG.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/auto-print-usage.webp",
+          "video": "",
+          "caption": "Auto Print batch PDF and DWG export window."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "export-sync-miro",
+      "name": "Export & Sync",
+      "group": "miro",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/export-sync-miro.png",
+      "summary": "Exports selected Revit sheets to PNG and syncs to Miro.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/export-sync-miro-usage.webp",
+          "video": "",
+          "caption": "Revit to Miro export and sync window."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "view-creation-suite",
+      "name": "View Creation Suite",
+      "group": "automate-views-sheets",
+      "component": "STARLIT tab",
+      "stack": "AUTOMATE",
+      "icon": "assets/icons/view-creation-suite.png",
+      "summary": "Creates plans, RCPs, sections, elevations, and 3D views in bulk.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/view-creation-suite-usage.webp",
+          "video": "",
+          "caption": "View Creation Suite task and scope window."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "automate-sheets",
+      "name": "Automate Sheets",
+      "group": "automate-views-sheets",
+      "component": "STARLIT tab",
+      "stack": "AUTOMATE",
+      "icon": "assets/icons/automate-sheets.png",
+      "summary": "Creates sheets from Excel and optionally places views on them.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/automate-sheets-usage.webp",
+          "video": "",
+          "caption": "Automate Sheets from Excel preview window."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "sheet-layout-mapper",
+      "name": "Sheet Layout Mapper",
+      "group": "automate-views-sheets",
+      "component": "STARLIT tab",
+      "stack": "AUTOMATE",
+      "icon": "assets/icons/sheet-layout-mapper.png",
+      "summary": "Groups sheets into sets and maps views onto sheet grids.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/sheet-layout-mapper-usage.webp",
+          "video": "",
+          "caption": "Sheet Layout Mapper sheet pool window."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "copy-sheet-views",
+      "name": "Copy Sheet Views",
+      "group": "automate-views-sheets",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/copy-sheet-views.png",
+      "summary": "Duplicates selected sheet viewports to a picked offset.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "mcp-sessions",
+      "name": "MCP Sessions",
+      "group": "ai-bridge",
+      "component": "STARLIT tab",
+      "stack": "",
+      "icon": "assets/icons/mcp-sessions.png",
+      "summary": "Assigns a local MCP port and shows running Revit sessions.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-ga",
+      "name": "Architecture plans",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-pane.png",
+      "summary": "Dimensions, tags, and checks the active floor plan.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-plandims",
+      "name": "Dimension this plan",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-pane.png",
+      "summary": "Places interior wall-face chains, overalls, and grid dimensions.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-extdims",
+      "name": "Exterior dimensions",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-pane.png",
+      "summary": "Adds solid-and-void, grid, and overall chains outside each face.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-tags",
+      "name": "Tag this view",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-pane.png",
+      "summary": "Tags untagged rooms, doors, windows, and fixtures cleanly.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-roomviews",
+      "name": "Room views",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-pane.png",
+      "summary": "Creates an enlarged plan and four interior elevations per room.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-levelviews",
+      "name": "Level views",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-pane.png",
+      "summary": "Creates floor and ceiling plans per level or scope box.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-elevations",
+      "name": "Elevations",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-elev-sec.png",
+      "summary": "Previews, creates, and annotates one elevation per building face.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-sections",
+      "name": "Sections",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-elev-sec.png",
+      "summary": "Previews, creates, and annotates sections through openings both ways.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-wallsection",
+      "name": "Wall section",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-wall-section.png",
+      "summary": "Builds wall section, elevation, 3D, and plan strips on one sheet.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/ann-wallsection-usage.webp",
+          "video": "",
+          "caption": "Wall section pack selected in the ANNOTATIONS pane."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-stairsheets",
+      "name": "Staircase sheets",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-staircase.png",
+      "summary": "Creates enlarged stair plans and flight section on a sheet.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/ann-stairsheets-usage.webp",
+          "video": "",
+          "caption": "Staircase sheets pack selected in the ANNOTATIONS pane."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-liftsheets",
+      "name": "Elevator sheets",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-elevator.png",
+      "summary": "Creates enlarged lift plans and shaft section on one sheet.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/ann-liftsheets-usage.webp",
+          "video": "",
+          "caption": "Elevator sheets pack selected in the ANNOTATIONS pane."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-cwset",
+      "name": "Curtain wall detail sets",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-pane.png",
+      "summary": "Creates annotated curtain wall elevation, plan, and section sheets.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-dwlegend",
+      "name": "Door & window legend",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-pane.png",
+      "summary": "Builds a dimensioned legend sheet of active door and window types.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/ann-dwlegend-usage.webp",
+          "video": "",
+          "caption": "Door & window legend options in the ANNOTATIONS pane."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-sheets",
+      "name": "Put views on sheets",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-pane.png",
+      "summary": "Packs Project Browser selected views cleanly onto sheets.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "ann-checks",
+      "name": "Check views",
+      "group": "annotations-pane",
+      "component": "ANNOTATIONS pane",
+      "stack": "",
+      "icon": "assets/icons/ann-pane.png",
+      "summary": "Checks views for untagged items, bad dims, overlaps, and empty sheets.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "util-open-files",
+      "name": "Open Files",
+      "group": "starlit-utility",
+      "component": "STARLIT UTILITY",
+      "stack": "",
+      "icon": "assets/icons/util-open-files.svg",
+      "summary": "Opens PrintSetMap models in the Revit version each needs.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/util-open-files-usage.webp",
+          "video": "",
+          "caption": "Open Files slice on the STARLIT UTILITY action wheel."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "util-export",
+      "name": "Export",
+      "group": "starlit-utility",
+      "component": "STARLIT UTILITY",
+      "stack": "",
+      "icon": "assets/icons/util-export.svg",
+      "summary": "Batch exports models and sheet sets to PDF, DWG, NWC, or IFC.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/util-export-usage.webp",
+          "video": "",
+          "caption": "Export slice on the STARLIT UTILITY action wheel."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "util-home-pc",
+      "name": "Home PC",
+      "group": "starlit-utility",
+      "component": "STARLIT UTILITY",
+      "stack": "",
+      "icon": "assets/icons/util-home-pc.svg",
+      "summary": "Runs export jobs queued remotely from your laptop.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/util-home-pc-usage.webp",
+          "video": "",
+          "caption": "Home PC slice on the STARLIT UTILITY action wheel."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    },
+    {
+      "id": "util-ai-sessions",
+      "name": "AI Sessions",
+      "group": "starlit-utility",
+      "component": "STARLIT UTILITY",
+      "stack": "",
+      "icon": "assets/icons/util-ai-sessions.svg",
+      "summary": "Lists running Revit sessions, active AIs, and open requests.",
+      "video": "",
+      "poster": "",
+      "media": {
+        "usage": {
+          "file": "assets/media/util-ai-sessions-usage.webp",
+          "video": "",
+          "caption": "STARLIT AI Sessions monitor window."
+        },
+        "output": {
+          "file": "",
+          "video": "",
+          "caption": ""
+        }
+      }
+    }
+  ]
+}

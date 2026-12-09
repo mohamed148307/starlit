@@ -1,80 +1,261 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>STARLIT · Productivity Tools for Autodesk Revit</title>
-  <link rel="icon" type="image/png" href="icon.png">
-  <style>
-    :root{--bg:#070A14;--sky:#10172D;--card:#0D1325;--line:#232C4A;--gold:#D4AF37;--gold2:#F4D47A;--fg:#F2F5FC;--muted:#9CA6C2;}
-    *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:var(--fg);
-      background:radial-gradient(circle at 22% 14%, #1A2444 0%, var(--bg) 56%);display:flex;align-items:center;justify-content:center;padding:32px}
-    .wrap{width:100%;max-width:760px;background:linear-gradient(180deg,var(--sky),var(--card));border:1px solid var(--line);
-      border-top:2px solid var(--gold);border-radius:14px;padding:40px 36px;box-shadow:0 28px 80px rgba(0,0,0,.55)}
-    .hero{display:flex;align-items:center;gap:24px;margin-bottom:28px}
-    .mark{width:84px;height:84px;filter:drop-shadow(0 0 18px rgba(242,198,88,.45))}
-    .wm{height:30px;display:block;margin-bottom:8px}
-    .sub{color:var(--gold2);font-size:13px;letter-spacing:.16em;text-transform:uppercase}
-    .desc{color:var(--muted);line-height:1.6;margin:0 0 24px;font-size:15px}
-    .card{background:#090E1D;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:26px}
-    .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
-    .ver{font-size:14px;color:var(--gold2);font-weight:600;letter-spacing:.04em}
-    .notes{color:#DCE2F2;font-size:14px;margin:10px 0 0}
-    .sha{font-family:Consolas,monospace;font-size:11.5px;color:var(--muted);margin-top:8px;word-break:break-all}
-    .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
-    .pill{font-size:12px;color:#DCE2F2;background:#111830;border:1px solid #242E4C;border-radius:999px;padding:5px 12px}
-    .actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-    a.btn{text-decoration:none;padding:13px 22px;border-radius:8px;font-weight:600;font-size:14px;transition:.15s}
-    a.primary{background:linear-gradient(180deg,#4B3B19,#312610);color:#FFF0C2;border:1px solid var(--gold)}
-    a.primary:hover{background:#59461E}
-    a.ghost{background:#141C35;color:var(--fg);border:1px solid var(--line)}
-    a.ghost:hover{border-color:var(--gold)}
-    .foot{margin-top:24px;padding-top:16px;border-top:1px solid #1C233B;color:#747E9E;font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STARLIT · Tools for Autodesk Revit</title>
+<meta name="description" content="STARLIT puts drawing, coordination, and batch export tools on one Autodesk Revit tab, with the ANNOTATIONS pane and STARLIT UTILITY.">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <main class="wrap">
-    <div class="hero">
-      <img class="mark" src="assets/starlit-loader.svg" alt="STARLIT">
+
+<header class="site-bar" id="site-bar">
+  <div class="wrap site-bar-in">
+    <a class="brand" href="#top" aria-label="STARLIT home">
+      <img class="brand-mark" src="assets/starlit-mark-white.svg" alt="" width="30" height="30">
+      <img class="brand-word" src="assets/starlit-wordmark-white-gold.svg" alt="STARLIT" width="116" height="14">
+    </a>
+
+    <nav class="top-nav" aria-label="Page sections">
+      <a class="nav-link" href="#ribbon" data-sec="ribbon">Ribbon</a>
+      <a class="nav-link" href="#all-tools" data-sec="all-tools">All tools</a>
+      <a class="nav-link" href="#install" data-sec="install">Install</a>
+    </nav>
+
+    <div class="bar-end">
+      <span class="ver-chip" id="bar-ver">v1.2.0</span>
+      <a class="bar-get" id="bar-dl" href="https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Setup.exe" tabindex="-1">Download</a>
+    </div>
+  </div>
+  <div class="scroll-meter" id="scroll-meter" aria-hidden="true"></div>
+</header>
+
+<section class="hero" id="top" data-nav-sec="top">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="lockup-stacked" aria-label="STARLIT">
+      <img class="lockup-mark" src="assets/starlit-mark-white.svg" alt="" width="96" height="96">
+      <img class="lockup-word" src="assets/starlit-wordmark-white-gold.svg" alt="STARLIT" width="320" height="40">
+    </div>
+
+    <h1>One Revit tab for drawing production.</h1>
+
+    <div class="hero-actions">
+      <a class="btn-primary" id="download-btn" href="https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Setup.exe">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/>
+        </svg>
+        <span id="download-label">Download STARLIT</span>
+        <span class="btn-ver" id="hero-ver">v1.2.0</span>
+      </a>
+      <p class="hero-facts">Revit 2022 to 2027, needs pyRevit, no admin rights <span id="hero-size" class="mono"></span></p>
+    </div>
+  </div>
+</section>
+
+<main>
+  <!-- INTERACTIVE REVIT RIBBON -->
+  <section class="ribbon-sec" id="ribbon" data-nav-sec="ribbon">
+    <div class="ribbon-wrap">
+      <div class="ribbon-top-row">
+        <div>
+          <p class="kicker">What is STARLIT Tools</p>
+          <h2>Click any ribbon button to see what it does.</h2>
+        </div>
+
+        <div class="search-box">
+          <div class="search-wrap">
+            <label class="sr-only" for="tool-search">Search tools</label>
+            <svg class="search-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+            </svg>
+            <input type="search" id="tool-search" placeholder="Search 52 tools…" autocomplete="off">
+            <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>&times;</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="search-matches" id="search-matches" hidden></div>
+
+      <!-- Revit 2024 Ribbon Shell -->
+      <div class="revit-ribbon" id="revit-ribbon">
+        <div class="rb-tabbar" aria-label="Revit ribbon tabs">
+          <div class="rb-tabs" aria-hidden="true">
+            <span class="rb-tab rb-tab-file">File</span>
+            <span class="rb-tab">Architecture</span>
+            <span class="rb-tab">Structure</span>
+            <span class="rb-tab">Systems</span>
+            <span class="rb-tab">Insert</span>
+            <span class="rb-tab">Annotate</span>
+            <span class="rb-tab">View</span>
+            <span class="rb-tab">Manage</span>
+            <span class="rb-tab">Add-Ins</span>
+            <span class="rb-tab is-active">STARLIT</span>
+          </div>
+          <div class="rb-scroll-ctrl" id="rb-scroll-ctrl" hidden>
+            <span class="rb-scroll-hint">Scroll panels</span>
+            <button type="button" class="rb-nav-btn" id="rb-prev" aria-label="Scroll ribbon left">&#8249;</button>
+            <button type="button" class="rb-nav-btn" id="rb-next" aria-label="Scroll ribbon right">&#8250;</button>
+          </div>
+        </div>
+
+        <div class="rb-viewport" id="rb-viewport">
+          <div class="rb-panels" id="rb-panels" role="region" aria-label="STARLIT Revit ribbon panels"></div>
+        </div>
+      </div>
+
+      <!-- Inline Tool Viewer -->
+      <section class="tool-viewer" id="tool-viewer" aria-live="polite" hidden>
+        <div class="tv-head">
+          <div class="tv-title-wrap">
+            <div class="tv-icon-box"><img id="tv-icon" src="" alt="" width="34" height="34"></div>
+            <div class="tv-meta">
+              <div class="tv-badges">
+                <span class="comp-tag" id="tv-group"></span>
+                <span class="tv-pos mono" id="tv-pos"></span>
+              </div>
+              <h3 id="tv-title"></h3>
+              <p class="tv-summary" id="tv-summary"></p>
+            </div>
+          </div>
+          <div class="tv-actions">
+            <button type="button" class="tv-step" id="tv-prev" aria-label="Previous tool">&#8592; Prev</button>
+            <button type="button" class="tv-step" id="tv-next" aria-label="Next tool">Next &#8594;</button>
+            <button type="button" class="tv-close" id="tv-close" aria-label="Close tool viewer">&times;</button>
+          </div>
+        </div>
+
+        <div class="tv-body" id="tv-body">
+          <!-- ANNOTATIONS 15-pack list (shown when ANNOTATIONS or a pack is selected) -->
+          <aside class="tv-packs" id="tv-packs" hidden aria-label="ANNOTATIONS packs">
+            <div class="tv-packs-head">
+              <span>ANNOTATIONS PANE</span>
+              <span class="mono">15 packs</span>
+            </div>
+            <div class="tv-packs-list" id="tv-packs-list"></div>
+          </aside>
+
+          <!-- Media Stage -->
+          <div class="tv-stage-col">
+            <div class="tv-tabs" role="tablist" aria-label="Tool media">
+              <button type="button" class="tv-tab is-active" id="tab-usage" data-tab="usage" role="tab" aria-selected="true">How it is used</button>
+              <button type="button" class="tv-tab" id="tab-output" data-tab="output" role="tab" aria-selected="false" hidden>Output</button>
+            </div>
+            <div class="tv-stage" id="tv-stage"></div>
+            <p class="tv-caption" id="tv-caption" hidden></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- STARLIT UTILITY Strip -->
+      <div class="utility-strip" id="utility-strip" aria-label="STARLIT UTILITY desktop wheel">
+        <div class="util-label">
+          <img src="assets/starlit-mark-white.svg" alt="" width="20" height="20">
+          <div>
+            <strong>STARLIT UTILITY</strong>
+            <span>Desktop wheel</span>
+          </div>
+        </div>
+        <div class="util-buttons" id="util-buttons"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL TOOLS (collapsed by default) -->
+  <section class="all-tools-sec" id="all-tools" data-nav-sec="all-tools">
+    <div class="wrap">
+      <details class="all-tools-box" id="all-tools-details">
+        <summary class="all-tools-toggle">
+          <span>All tools</span>
+          <span class="all-tools-meta"><span class="mono" id="all-tools-count">52 tools</span> <span class="chev" aria-hidden="true">&#9662;</span></span>
+        </summary>
+        <div class="all-tools-list" id="all-tools-list"></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- INSTALL -->
+  <section class="install-sec" id="install" data-nav-sec="install">
+    <div class="wrap">
+      <p class="kicker">Setup</p>
+      <h2>Install</h2>
+
+      <div class="cols-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>Download</h3>
+          <p>Get <code>STARLIT-Setup.exe</code>.</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>Run</h3>
+          <p>Install per user, no admin needed.</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>Open Revit</h3>
+          <p>Use the STARLIT tab and Utility. The tab needs pyRevit.</p>
+        </article>
+      </div>
+
+      <div class="cols-2 info-cards">
+        <article class="card">
+          <h3>Licence</h3>
+          <p>Enter your name and email on first launch to activate online.</p>
+        </article>
+        <article class="card">
+          <h3>Updates</h3>
+          <p>Update inside Revit from STARLIT &gt; Update when idle.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap footer-in">
+    <div class="footer-brand">
+      <img src="assets/starlit-mark-white.svg" alt="" width="20" height="20">
+      <span>STARLIT · Revit 2022–2027</span>
+    </div>
+    <div class="footer-meta">
+      <span class="mono" id="footer-ver">Version 1.2.0</span>
+      <span class="sep" aria-hidden="true">·</span>
+      <button type="button" class="link-btn" id="open-notes">Release notes</button>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Revit-style Tooltip -->
+<div class="rb-tooltip" id="rb-tooltip" role="tooltip" hidden>
+  <div class="tt-head">
+    <img id="tt-icon" src="" alt="" width="20" height="20">
+    <div>
+      <strong id="tt-title"></strong>
+      <span id="tt-group"></span>
+    </div>
+  </div>
+  <p id="tt-summary"></p>
+</div>
+
+<!-- Release Notes Modal -->
+<div class="modal-backdrop" id="notes-modal" hidden>
+  <div class="modal-panel modal-panel-sm" role="dialog" aria-modal="true" aria-labelledby="notes-title">
+    <div class="modal-head">
       <div>
-        <img class="wm" src="assets/starlit-wordmark-gold.svg" alt="STARLIT">
-        <div class="sub">Autodesk Revit Productivity Suite</div>
+        <p class="modal-group" id="notes-sub">latest.json</p>
+        <h2 id="notes-title">Release Notes</h2>
       </div>
+      <button type="button" class="modal-close" id="notes-close" aria-label="Close release notes">&times;</button>
     </div>
-    <p class="desc">Double-click <strong>STARLIT-Setup.exe</strong> to install or upgrade STARLIT for Autodesk Revit (requires pyRevit for v1.x). Offline-safe: STARLIT checks for updates at most once a day and installs only when you click Update.</p>
-    <div class="pills">
-      <span class="pill">Per-user Windows installer</span>
-      <span class="pill">No admin rights required</span>
-      <span class="pill">Preserves your data\ folder</span>
-      <span class="pill">Clean Windows uninstall</span>
+    <div class="modal-body">
+      <pre class="notes-pre" id="notes-pre"></pre>
     </div>
-    <div class="card">
-      <div class="row">
-        <div class="ver" id="ver">Loading latest release...</div>
-        <div style="color:#747E9E;font-size:12px" id="sz"></div>
-      </div>
-      <div class="notes" id="notes"></div>
-      <div class="sha" id="sha"></div>
-    </div>
-    <div class="actions">
-      <a class="btn primary" id="dl" href="https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Setup.exe">Download STARLIT</a>
-    </div>
-    <div class="foot">
-      <span>STARLIT · Heart of light</span>
-      <span>No GitHub account required</span>
-    </div>
-  </main>
-  <script>
-    fetch('latest.json?t=' + Date.now()).then(r => r.json()).then(d => {
-      document.getElementById('ver').textContent = 'Version ' + d.version + '  ·  Windows Installer';
-      document.getElementById('notes').textContent = d.notes || '';
-      const sz = d.installer_size || d.size;
-      if (sz) document.getElementById('sz').textContent = (sz / (1024 * 1024)).toFixed(2) + ' MB';
-      const sha = d.installer_sha256 || d.sha256;
-      if (sha) document.getElementById('sha').textContent = 'Installer SHA-256: ' + sha;
-      if (d.installer_url) document.getElementById('dl').href = d.installer_url;
-    }).catch(() => { document.getElementById('ver').textContent = 'STARLIT Releases'; });
-  </script>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
 </body>
 </html>
