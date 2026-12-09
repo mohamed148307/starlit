@@ -122,7 +122,12 @@
       const d = await res.json();
       state.latest = d;
 
-      const ver = d.version || "1.2.0";
+      // Website display version/size are decoupled from the updater channel:
+      // `site_version`/`site_installer_size` describe the installer the Download
+      // button serves (GitHub "latest" release). `version` stays the pyRevit
+      // updater channel so existing clients are not disturbed.
+      const ver = d.site_version || d.version || "1.2.0";
+      const sizeBytes = d.site_installer_size || d.installer_size;
       const targetUrl = d.installer_url || DEFAULT_DOWNLOAD_URL;
       dlLinks.forEach((a) => {
         a.href = targetUrl;
@@ -137,8 +142,8 @@
       if (barVer) barVer.textContent = "v" + ver;
       if (heroVer) heroVer.textContent = "v" + ver;
       if (ribbonVer) ribbonVer.textContent = "VERSION " + ver;
-      if (heroSize && d.installer_size) {
-        heroSize.textContent = "· " + (d.installer_size / (1024 * 1024)).toFixed(1) + " MB";
+      if (heroSize && sizeBytes) {
+        heroSize.textContent = "· " + (sizeBytes / (1024 * 1024)).toFixed(1) + " MB";
       }
       if (footerVer) {
         const relDate = d.date || d.published_at || "";
@@ -678,8 +683,8 @@
     if (!notesModal) return;
     state.lastFocus = triggerEl || document.activeElement;
     const d = state.latest;
-    if (notesSub) notesSub.textContent = d ? `Version ${d.version || "1.2.0"} · ${d.tag || ""}` : "STARLIT Release Notes";
-    if (notesPre) notesPre.textContent = (d && d.notes) ? d.notes : "Release notes are loaded from latest.json.";
+    if (notesSub) notesSub.textContent = d ? `Version ${d.site_version || d.version || "1.2.0"} · ${d.site_tag || d.tag || ""}` : "STARLIT Release Notes";
+    if (notesPre) notesPre.textContent = (d && (d.site_notes || d.notes)) ? (d.site_notes || d.notes) : "Release notes are loaded from latest.json.";
     notesModal.hidden = false;
     if (notesClose) notesClose.focus();
   }
