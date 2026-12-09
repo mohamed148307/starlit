@@ -147,9 +147,10 @@
       }
       if (footerVer) {
         const relDate = d.date || d.published_at || "";
+        const tag = d.site_tag || d.tag || "Windows";
         footerVer.textContent = relDate
           ? `Version ${ver} · ${relDate}`
-          : `Version ${ver} · ${d.tag || "Windows"}`;
+          : `Version ${ver} · ${tag}`;
       }
     } catch (_) {
       // Keep safe defaults
