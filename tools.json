@@ -8,6 +8,12 @@
       "short": "STARLIT"
     },
     {
+      "id": "show",
+      "name": "SHOW",
+      "component": "STARLIT tab",
+      "short": "Show"
+    },
+    {
       "id": "file-management",
       "name": "FILE MANAGEMENT",
       "component": "STARLIT tab",
@@ -24,12 +30,6 @@
       "name": "ANNOTATION",
       "component": "STARLIT tab",
       "short": "Annotation"
-    },
-    {
-      "id": "review",
-      "name": "REVIEW",
-      "component": "STARLIT tab",
-      "short": "Review"
     },
     {
       "id": "coordination",
@@ -54,12 +54,6 @@
       "name": "AUTOMATE VIEWS & SHEETS",
       "component": "STARLIT tab",
       "short": "Views & Sheets"
-    },
-    {
-      "id": "ai-bridge",
-      "name": "AI BRIDGE",
-      "component": "STARLIT tab",
-      "short": "AI Bridge"
     },
     {
       "id": "annotations-pane",
@@ -101,6 +95,18 @@
       ]
     },
     {
+      "id": "show",
+      "title": "SHOW",
+      "items": [
+        {
+          "type": "combobox",
+          "id": "show-focus",
+          "label": "SHOW",
+          "value": "ALL TOOLS"
+        }
+      ]
+    },
+    {
       "id": "file-management",
       "title": "FILE MANAGEMENT",
       "items": [
@@ -135,13 +141,12 @@
             {
               "id": "tps-sync",
               "label": "TPS SYNC"
+            },
+            {
+              "id": "vt-management",
+              "label": "VT management"
             }
           ]
-        },
-        {
-          "type": "large",
-          "id": "vt-management",
-          "label": "VT\nmanagement"
         },
         {
           "type": "stack",
@@ -183,18 +188,16 @@
             {
               "id": "panel-to-casework",
               "label": "Panel to Casework"
+            },
+            {
+              "id": "subtract-col-floor",
+              "label": "Subtract Columns From Floor"
+            },
+            {
+              "id": "subtract-col-wall",
+              "label": "Subtract Columns From Wall"
             }
           ]
-        },
-        {
-          "type": "large",
-          "id": "subtract-col-floor",
-          "label": "Subtract Col\nfrom Floor"
-        },
-        {
-          "type": "large",
-          "id": "subtract-col-wall",
-          "label": "Subtract Col\nfrom Wall"
         }
       ]
     },
@@ -210,20 +213,14 @@
       ]
     },
     {
-      "id": "review",
-      "title": "REVIEW",
+      "id": "coordination",
+      "title": "COORDINATION",
       "items": [
         {
           "type": "large",
           "id": "section-box-selection",
-          "label": "Section Box\nAround Selection"
-        }
-      ]
-    },
-    {
-      "id": "coordination",
-      "title": "COORDINATION",
-      "items": [
+          "label": "Scope Box\nAround Selection"
+        },
         {
           "type": "large",
           "id": "comment-plus",
@@ -300,24 +297,12 @@
             {
               "id": "sheet-layout-mapper",
               "label": "Sheet Layout Mapper"
+            },
+            {
+              "id": "copy-sheet-views",
+              "label": "Copy Sheet Views"
             }
           ]
-        },
-        {
-          "type": "large",
-          "id": "copy-sheet-views",
-          "label": "Copy Sheet\nViews"
-        }
-      ]
-    },
-    {
-      "id": "ai-bridge",
-      "title": "AI BRIDGE",
-      "items": [
-        {
-          "type": "large",
-          "id": "mcp-sessions",
-          "label": "MCP\nSessions"
         }
       ]
     }
@@ -762,8 +747,8 @@
     },
     {
       "id": "section-box-selection",
-      "name": "Section Box Around Selection",
-      "group": "review",
+      "name": "Scope Box Around Selection",
+      "group": "coordination",
       "component": "STARLIT tab",
       "stack": "",
       "icon": "assets/icons/section-box-selection.png",
@@ -1044,29 +1029,6 @@
       "stack": "",
       "icon": "assets/icons/copy-sheet-views.png",
       "summary": "Duplicates selected sheet viewports to a picked offset.",
-      "video": "",
-      "poster": "",
-      "media": {
-        "usage": {
-          "file": "",
-          "video": "",
-          "caption": ""
-        },
-        "output": {
-          "file": "",
-          "video": "",
-          "caption": ""
-        }
-      }
-    },
-    {
-      "id": "mcp-sessions",
-      "name": "MCP Sessions",
-      "group": "ai-bridge",
-      "component": "STARLIT tab",
-      "stack": "",
-      "icon": "assets/icons/mcp-sessions.png",
-      "summary": "Assigns a local MCP port and shows running Revit sessions.",
       "video": "",
       "poster": "",
       "media": {

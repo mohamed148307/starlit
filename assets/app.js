@@ -239,7 +239,7 @@
           const upd = state.toolMap.get("starlit-update");
           const rel = state.toolMap.get("starlit-reload");
           state.ribbonOrder.push("starlit-about", "starlit-update", "starlit-reload");
-          const ver = (state.latest && state.latest.version) || "1.2.0";
+          const ver = (state.latest && (state.latest.site_version || state.latest.version)) || "2.0.0";
           return `
             <div class="rb-panel rb-panel-brand" data-panel="${esc(panel.id)}">
               <div class="rb-panel-body">
@@ -277,6 +277,14 @@
                   <img src="${esc(t.icon)}" alt="" width="30" height="30">
                   <span>${esc(item.label)}</span>
                 </button>
+              `;
+            }
+            if (item.type === "combobox") {
+              return `
+                <div class="rb-combo" data-combo="${esc(item.id)}">
+                  <span class="rb-combo-label">${esc(item.value || "ALL TOOLS")}</span>
+                  <svg class="rb-combo-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </div>
               `;
             }
             if (item.type === "stack") {

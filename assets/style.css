@@ -631,3 +631,10 @@ h2{margin:0 0 8px;font:650 clamp(20px,2.2vw,28px)/1.16 var(--disp);letter-spacin
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
 }
+
+/* SHOW Focus Bar dropdown (native combobox mirror) */
+.rb-combo{display:inline-flex;align-items:center;gap:8px;min-width:120px;height:30px;padding:0 10px;
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);border-radius:6px;
+  font-size:11px;letter-spacing:.04em;color:#e9e4d6;white-space:nowrap;align-self:center;}
+.rb-combo-label{flex:1;}
+.rb-combo-caret{width:14px;height:14px;opacity:.7;flex:none;}
