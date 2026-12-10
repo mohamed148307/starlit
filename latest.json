@@ -27,17 +27,17 @@
     },
     "utility": {
       "name": "STARLIT UTILITY",
-      "version": "1.2.1",
-      "url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.5-u1.2.1/STARLIT-Utility.zip",
-      "sha256": "4ed2dd49d4820e799bd86011a891f5bf742eb2b28022dad3d46623e0229edb79",
-      "size": 1016252,
-      "notes": "STARLIT UTILITY 1.2.1",
+      "version": "1.2.2",
+      "url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.5-u1.2.2/STARLIT-Utility.zip",
+      "sha256": "fc5fed8fc708c89a9c52cf99e373d28356f8e477aff3814387bccff7826e229a",
+      "size": 1117014,
+      "notes": "STARLIT UTILITY 1.2.2\n\nNew: open Revit models on this PC from your phone (Telegram bot).\n- In Open Files, press \"Telegram bot\". Paste a bot token (in Telegram, message @BotFather and send /newbot), choose the folder with your model registry Excel files, press \"Pair a phone\" and send the code to your bot, then press START BOT.\n- The bot works in the background: it keeps answering with the Utility closed, and with \"Start with Windows\" ticked it starts again by itself after a restart. It only needs an internet connection.\n- On the phone: /open, pick a project, tick the models, then Open. They open in a new Revit session through STARLIT. /status shows what is happening, /help lists the commands.\n- Fixed menus, no AI. Only phones you paired get an answer. The token is kept encrypted for your Windows user.\n- \"Same session\", \"Each own session\" and \"Detach from central\" need an extra Revit add-in that STARLIT UTILITY does not install: the bot tells you so and which choice works.\n- STOP BOT in the same window stops it and takes it out of Windows start.\n\nAlso:\n- Home PC is now called Remote PC.\n- Every Utility window shows the STARLIT icon on the taskbar.\n- Installing or updating STARLIT pauses the bot for that moment; it starts again by itself.",
       "requires": {
         "runtime": "1.0.0"
       },
-      "signed_url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.5-u1.2.1/STARLIT-Utility-signed.zip",
-      "signed_sha256": "1f58275593e061d772af777544396f30044d5a129eb51d0ba75aa5d158376d6b",
-      "signed_size": 1048370
+      "signed_url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.5-u1.2.2/STARLIT-Utility-signed.zip",
+      "signed_sha256": "757b8328d4859a6b5a03ddfa9837af6fdfab16a8007dc6f1318aced9c63e89a2",
+      "signed_size": 1149140
     },
     "runtime": {
       "name": "STARLIT Python runtime",
