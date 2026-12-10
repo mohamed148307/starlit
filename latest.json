@@ -3,11 +3,11 @@
   "schema": 2,
   "version": "1.2.0",
   "tag": "v1.2.0-u1.2.0",
-  "site_version": "2.0.3",
-  "site_tag": "v2.0.3-u1.2.0",
-  "site_installer_size": 52344320,
-  "site_installer_sha256": "f5767e79dc72e131c1a1d42d171322dda28499d2681d68d4210dd5d1d4331087",
-  "site_notes": "STARLIT 2.0.3 — standalone, no pyRevit required.\n\nOne installer sets up STARLIT for the current Windows user (no admin, no git, no pyRevit). The STARLIT tab and the ANNOTATIONS pane load straight into Revit 2022 to 2027. Installs alongside pyRevit cleanly if you already have it.\n\nInstall and update with Revit open. You do not need to close Revit. An Update button on the STARLIT tab downloads the new version and swaps it into the running Revit with no restart.\n\nOn a first install, STARLIT appears the next time Revit starts. Revit asks once to Always Load. The add-in is not code-signed yet, so Revit asks again after each update.\n\nThis build keeps the 2.0.2 fixes: the Revit 2026.5 licence crash, the offline-licence line only when the PC is offline, hard-bounded startup waits, the Night Sky theme, and the current ribbon (SHOW Focus Bar and the ANNOTATIONS pane).\n\nLicence: on first use STARLIT asks for your name and email and activates this PC online by itself, then renews quietly whenever the PC is online.",
+  "site_version": "2.0.4",
+  "site_tag": "v2.0.4-u1.2.0",
+  "site_installer_size": 52353024,
+  "site_installer_sha256": "864c88e76a4e844b37db96a03522e457e7e1f9aaa8aea427353971c1e20ec39e",
+  "site_notes": "STARLIT 2.0.4 — standalone, no pyRevit required.\n\nOne installer sets up STARLIT for the current Windows user (no admin, no git, no pyRevit). The STARLIT tab and the ANNOTATIONS pane load straight into Revit 2022 to 2027. Installs alongside pyRevit cleanly if you already have it.\n\nInstall and update with Revit open. You do not need to close Revit. An Update button on the STARLIT tab downloads the new version and swaps it into the running Revit with no restart. The Update button's fallback download is fixed.\n\nThe installer now tells you, in its own window, that Revit asks once whether to load STARLIT and that you must click \"Always Load\". Pressing Enter or Esc picks \"Do Not Load\". If STARLIT did not load the last time Revit started, running the installer again says so.\n\nOn a first install, STARLIT appears the next time Revit starts. Revit asks once to Always Load. The add-in is not code-signed yet, so Revit asks again after each update.\n\nThis build keeps the 2.0.2 fixes: the Revit 2026.5 licence crash, the offline-licence line only when the PC is offline, hard-bounded startup waits, the Night Sky theme, and the current ribbon (SHOW Focus Bar and the ANNOTATIONS pane).\n\nLicence: on first use STARLIT asks for your name and email and activates this PC online by itself, then renews quietly whenever the PC is online.",
   "installer_url": "https://github.com/mohamed148307/starlit/releases/latest/download/STARLIT-Setup.exe",
   "installer_sha256": "986c06f10686fb0d35efa82b44d393c29f024a31aa4b200203ed00be909d8957",
   "installer_size": 38632960,
@@ -47,11 +47,14 @@
     },
     "standalone": {
       "name": "STARLIT for Revit (no pyRevit)",
-      "version": "2.0.3",
-      "url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.3-u1.2.0/STARLIT-Standalone.zip",
-      "sha256": "b005c85ba2e621628af22ef52575f4b2a67754bd3fdd7ebb26ed252c4403f841",
-      "size": 30909730,
-      "notes": "Install and update with Revit open. The Update button swaps the new version into the running Revit with no restart. On a first install, Revit asks once to Always Load."
+      "version": "2.0.4",
+      "url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.4-u1.2.0/STARLIT-Standalone.zip",
+      "sha256": "d4bd070f5540d05a0285c1879a69738d486a918d9a294bd199dc76e3d3da83db",
+      "size": 30913587,
+      "installer_url": "https://github.com/mohamed148307/starlit/releases/download/v2.0.4-u1.2.0/STARLIT-Setup.exe",
+      "installer_sha256": "864c88e76a4e844b37db96a03522e457e7e1f9aaa8aea427353971c1e20ec39e",
+      "installer_size": 52353024,
+      "notes": "Install and update with Revit open. The Update button swaps the new version into the running Revit with no restart. The installer tells you, in its own window, to click \"Always Load\". Pressing Enter or Esc picks \"Do Not Load\". If STARLIT did not load the last time Revit started, running the installer again says so."
     }
   }
 }

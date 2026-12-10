@@ -240,7 +240,7 @@
           const upd = state.toolMap.get("starlit-update");
           const rel = state.toolMap.get("starlit-reload");
           state.ribbonOrder.push("starlit-about", "starlit-update", "starlit-reload");
-          const ver = (state.latest && (state.latest.site_version || state.latest.version)) || "2.0.3";
+          const ver = (state.latest && (state.latest.site_version || state.latest.version)) || "2.0.4";
           return `
             <div class="rb-panel rb-panel-brand" data-panel="${esc(panel.id)}">
               <div class="rb-panel-body">
