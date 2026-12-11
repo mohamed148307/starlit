@@ -3,15 +3,15 @@
   "schema": 2,
   "version": "1.2.0",
   "tag": "v1.2.0-u1.2.0",
-  "site_version": "2.0.5",
-  "site_tag": "v2.0.5-u1.2.1",
-  "site_installer_size": 52937728,
-  "site_installer_sha256": "18c806d0ba17bf426c49e9dfed10c40d5e3afb54d6b89433d70a027d14da8dfa",
-  "site_notes": "STARLIT 2.0.5 — standalone, no pyRevit required, now code-signed.\n\nOne installer sets up STARLIT for the current Windows user (no admin, no git, no pyRevit). The STARLIT tab and the ANNOTATIONS pane load straight into Revit 2022 to 2027. Installs alongside pyRevit cleanly if you already have it.\n\nSTARLIT is now signed with its own certificate, \"STARLIT Release Code Signing\". The installer explains this in its window, then Windows asks once whether to trust that certificate for your Windows user: click \"Yes\" (no admin rights needed). Revit then loads STARLIT without asking, now and after every update. If you click \"No\", STARLIT still installs, without signatures, and Revit asks once whether to load it: click \"Always Load\".\n\nInstall and update with Revit open. You do not need to close Revit. On a first install, STARLIT appears the next time Revit starts. Updating from 2.0.3 or 2.0.4 with the Update button installs 2.0.5 without signatures (Revit asks once more: click \"Always Load\"); run this installer once to get the signed version.\n\nIf Revit keeps asking about STARLIT although you click \"Always Load\": Revit saves that answer only when that Revit closes normally, and another Revit of the same year that was already open can overwrite it when it closes. Close every Revit of that year, start one, click \"Always Load\", close it normally, then start Revit again.\n\nNew in ANNOTATIONS: curtain-wall detail sets, and door and window legends as two separate tools. Includes STARLIT UTILITY 1.2.1.\n\nLicence: on first use STARLIT asks for your name and email and activates this PC online by itself, then renews quietly whenever the PC is online.",
-  "installer_url": "https://github.com/mohamed148307/starlit/releases/download/v2.0.5-u1.2.1/STARLIT-Setup.exe",
-  "installer_sha256": "18c806d0ba17bf426c49e9dfed10c40d5e3afb54d6b89433d70a027d14da8dfa",
-  "installer_size": 52937728,
-  "installer_version": "2.0.5",
+  "site_version": "2.0.6",
+  "site_tag": "v2.0.6-u1.2.2",
+  "site_installer_size": 53010944,
+  "site_installer_sha256": "64dc743bb03ea7a51c7cbab4dda86cca939e442d3158e5eef60f71f109affc2f",
+  "site_notes": "STARLIT 2.0.6 — standalone, no pyRevit required, code-signed.\n\nOne installer sets up STARLIT for the current Windows user (no admin, no git, no pyRevit). The STARLIT tab and the ANNOTATIONS pane load straight into Revit 2022 to 2027. Installs alongside pyRevit cleanly if you already have it.\n\nNew in this version:\n- A private author tool is no longer included.\n- When a plan gets no dimensions or no door and window tags, the report now says why in one line: dimensions hidden by the view template, or no tag family loaded.\n\nSTARLIT is signed with its own certificate, \"STARLIT Release Code Signing\". On a PC that trusts it (the installer asks once: click \"Yes\"), Revit loads STARLIT without asking, now and after every update. If you clicked \"No\", Revit asks once: click \"Always Load\".\n\nInstall and update with Revit open. The Update button on the STARLIT tab installs this version without a restart of Windows; on a first install, STARLIT appears the next time Revit starts.\n\nIf Revit keeps asking about STARLIT although you click \"Always Load\": close every Revit of that year, start one, click \"Always Load\", close it normally, then start Revit again.\n\nLicence: on first use STARLIT asks for your name and email and activates this PC online by itself, then renews quietly whenever the PC is online.",
+  "installer_url": "https://github.com/mohamed148307/starlit/releases/download/v2.0.6-u1.2.2/STARLIT-Setup.exe",
+  "installer_sha256": "64dc743bb03ea7a51c7cbab4dda86cca939e442d3158e5eef60f71f109affc2f",
+  "installer_size": 53010944,
+  "installer_version": "2.0.6",
   "url": "https://github.com/mohamed148307/starlit/releases/download/parts-v1.2.0-u1.2.0/STARLIT-Extension.zip",
   "notes": "STARLIT 1.2.0 + STARLIT UTILITY 1.2.0\n\nOne installer installs everything for the current Windows user (no admin, no git):\n- STARLIT for Revit 1.2.0, Revit 2022 to 2027. New on the tab: PARAMETERS MANAGEMENT, WORKSET ASSIGNER, TPS SYNC and VT management under FILE MANAGEMENT.\n- ANNOTATIONS is now included: its pane docks in Revit and its packs (GA plans, tags, sheets) run from there.\n- STARLIT UTILITY 1.2.0: one app button opens the action wheel (Open Files, Export, Home PC, AI Sessions). It brings its own Python.\n\nLicence: on first use STARLIT asks for your name and email and activates this PC online by itself. The licence renews by itself while the PC goes online from time to time.\n\nUpdates: STARLIT > About & Updates in Revit, or the Utility's own check, offers a new version when one is published.",
   "sha256": "96e0993e7c69a7f0388ad0fe6ff687bbd2d978a32fb20b920974ce411a1de311",
@@ -28,16 +28,16 @@
     "utility": {
       "name": "STARLIT UTILITY",
       "version": "1.2.2",
-      "url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.5-u1.2.2/STARLIT-Utility.zip",
-      "sha256": "fc5fed8fc708c89a9c52cf99e373d28356f8e477aff3814387bccff7826e229a",
-      "size": 1117014,
+      "url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.6-u1.2.2/STARLIT-Utility.zip",
+      "sha256": "3bf10334a602554f2ab082b50aefa66764e60323241e6abbb9f3041e87044dcb",
+      "size": 1117111,
       "notes": "STARLIT UTILITY 1.2.2\n\nNew: open Revit models on this PC from your phone (Telegram bot).\n- In Open Files, press \"Telegram bot\". Paste a bot token (in Telegram, message @BotFather and send /newbot), choose the folder with your model registry Excel files, press \"Pair a phone\" and send the code to your bot, then press START BOT.\n- The bot works in the background: it keeps answering with the Utility closed, and with \"Start with Windows\" ticked it starts again by itself after a restart. It only needs an internet connection.\n- On the phone: /open, pick a project, tick the models, then Open. They open in a new Revit session through STARLIT. /status shows what is happening, /help lists the commands.\n- Fixed menus, no AI. Only phones you paired get an answer. The token is kept encrypted for your Windows user.\n- \"Same session\", \"Each own session\" and \"Detach from central\" need an extra Revit add-in that STARLIT UTILITY does not install: the bot tells you so and which choice works.\n- STOP BOT in the same window stops it and takes it out of Windows start.\n\nAlso:\n- Home PC is now called Remote PC.\n- Every Utility window shows the STARLIT icon on the taskbar.\n- Installing or updating STARLIT pauses the bot for that moment; it starts again by itself.",
       "requires": {
         "runtime": "1.0.0"
       },
-      "signed_url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.5-u1.2.2/STARLIT-Utility-signed.zip",
-      "signed_sha256": "757b8328d4859a6b5a03ddfa9837af6fdfab16a8007dc6f1318aced9c63e89a2",
-      "signed_size": 1149140
+      "signed_url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.6-u1.2.2/STARLIT-Utility-signed.zip",
+      "signed_sha256": "f2a46b355376c9f0b622d819c09d38e8301759ef7ba533019d13e38f85665148",
+      "signed_size": 1149235
     },
     "runtime": {
       "name": "STARLIT Python runtime",
@@ -50,17 +50,17 @@
     },
     "standalone": {
       "name": "STARLIT for Revit (no pyRevit)",
-      "version": "2.0.5",
-      "url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.5-u1.2.1/STARLIT-Standalone.zip",
-      "sha256": "f7004f20575f7162c78f2d40b128e4a9c0116a1cf34b3af5ce373cf58920b81f",
-      "size": 31347888,
-      "installer_url": "https://github.com/mohamed148307/starlit/releases/download/v2.0.5-u1.2.1/STARLIT-Setup.exe",
-      "installer_sha256": "18c806d0ba17bf426c49e9dfed10c40d5e3afb54d6b89433d70a027d14da8dfa",
-      "installer_size": 52937728,
+      "version": "2.0.6",
+      "url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.6-u1.2.2/STARLIT-Standalone.zip",
+      "sha256": "3204617397467a9b09822288d6d27f9f9ca2ea6454d7648e225b3bc242507a99",
+      "size": 31320348,
+      "installer_url": "https://github.com/mohamed148307/starlit/releases/download/v2.0.6-u1.2.2/STARLIT-Setup.exe",
+      "installer_sha256": "64dc743bb03ea7a51c7cbab4dda86cca939e442d3158e5eef60f71f109affc2f",
+      "installer_size": 53010944,
       "notes": "Install and update with Revit open. The Update button swaps the new version into the running Revit with no restart. The installer tells you, in its own window, to click \"Always Load\". Pressing Enter or Esc picks \"Do Not Load\". If STARLIT did not load the last time Revit started, running the installer again says so.",
-      "signed_url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.5-u1.2.1/STARLIT-Standalone-signed.zip",
-      "signed_sha256": "bdd4025521b9ccb16da69534c505ed73089d4b2520bf5681f5ae7cda23a2ab0b",
-      "signed_size": 31445713
+      "signed_url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.6-u1.2.2/STARLIT-Standalone-signed.zip",
+      "signed_sha256": "528438b1335bf20dfc485ebe2a9bddab54337bd329b39913cdaf003b4b29f65a",
+      "signed_size": 31418124
     }
   }
 }
