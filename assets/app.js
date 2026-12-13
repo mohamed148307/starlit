@@ -140,6 +140,9 @@
       const ribbonVer = document.getElementById("rb-brand-ver");
 
       if (barVer) barVer.textContent = "v" + ver;
+      // Report a problem: open the issue form with the version already filled in.
+      const reportLink = document.getElementById("report-link");
+      if (reportLink) reportLink.href = "https://github.com/mohamed148307/starlit/issues/new?template=problem-report.yml&version=" + encodeURIComponent(ver);
       if (heroVer) heroVer.textContent = "v" + ver;
       if (ribbonVer) ribbonVer.textContent = "VERSION " + ver;
       if (heroSize && sizeBytes) {

@@ -1,0 +1,58 @@
+name: Report a problem
+description: Something in STARLIT does not work as expected.
+title: "[Problem] "
+labels: [bug, triage, user-report]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. This page is public, so leave out passwords, licence keys and client or project names.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - STARLIT tab in Revit
+        - ANNOTATIONS pane
+        - STARLIT UTILITY
+        - Installer or Update
+        - Website
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: STARLIT version
+      description: Shown in STARLIT > About & Updates, or on the website.
+      placeholder: "2.0.6"
+  - type: input
+    id: revit
+    attributes:
+      label: Revit version
+      placeholder: "2025"
+  - type: input
+    id: tool
+    attributes:
+      label: Which button or tool?
+      placeholder: "AUTO PRINT"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected, and what you saw instead. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open a model
+        2. Click ...
+        3. ...
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file
+      description: |
+        Drag the newest file from %LOCALAPPDATA%\STARLIT\logs into this box. The Report a problem button on the STARLIT tab opens that folder for you.

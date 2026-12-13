@@ -1,0 +1,12 @@
+[
+  {"name": "triage", "color": "fbca04", "description": "New, not sorted yet"},
+  {"name": "bug", "color": "d73a4a", "description": "Something does not work"},
+  {"name": "feature", "color": "a2eeef", "description": "New feature or change request"},
+  {"name": "maintenance", "color": "c5def5", "description": "Upkeep: builds, releases, clean-up, docs"},
+  {"name": "user-report", "color": "f9d0c4", "description": "Sent by a user from the app or the site"},
+  {"name": "cloud-fix", "color": "0e8a16", "description": "Claude can fix this in the cloud, no PC needed"},
+  {"name": "needs-local-test", "color": "5319e7", "description": "Needs a live test on the owner's PC (Revit or the app)"},
+  {"name": "local-test-passed", "color": "2ea44f", "description": "Local test passed"},
+  {"name": "local-test-failed", "color": "b60205", "description": "Local test failed"},
+  {"name": "build-failed", "color": "b60205", "description": "A check on main is failing"}
+]
