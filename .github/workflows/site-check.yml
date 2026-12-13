@@ -1,0 +1,59 @@
+# Checks the site on every push and pull request: JSON files parse, latest.json has
+# what the in-app updater needs, every linked file exists, the JavaScript is valid,
+# and every release download in latest.json exists with the right size.
+# Run it locally with: python .github/scripts/check_site.py
+name: site-check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Site check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/check_site.py
+
+  # A red check on main opens one "Build failing on main" issue (label build-failed),
+  # so it shows in the issue list and the daily watch; the next green run closes it.
+  alert:
+    name: Flag a red main
+    needs: check
+    if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Open or close the build-failed issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          FAILED: ${{ contains(needs.*.result, 'failure') }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          open=$(gh issue list --label build-failed --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ "$FAILED" = "true" ]; then
+            if [ -n "$open" ]; then
+              gh issue comment "$open" --body "Still failing at ${SHA:0:7}: $RUN_URL"
+            else
+              gh label create build-failed --color b60205 --description "A check on main is failing" --force
+              gh issue create --title "Build failing on main" --label build-failed \
+                --body "The ${GITHUB_WORKFLOW} check failed on main at ${SHA:0:7}. Details: $RUN_URL"
+            fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "Fixed: main is green again at ${SHA:0:7}. $RUN_URL"
+          fi
