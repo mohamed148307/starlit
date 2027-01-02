@@ -27,17 +27,17 @@
     },
     "utility": {
       "name": "STARLIT UTILITY",
-      "version": "1.2.3",
-      "url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.11-u1.2.3/STARLIT-Utility.zip",
-      "sha256": "a4657acaa58b3f660c4bb16e2fa66f58963245eff48de5f812ec19c6e18c664f",
-      "size": 1182808,
-      "notes": "STARLIT UTILITY 1.2.3\n\n- NWC export now downloads and sets up the Navisworks exporter from Autodesk when a PC lacks it, without admin rights.",
+      "version": "1.2.4",
+      "url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.11-u1.2.4/STARLIT-Utility.zip",
+      "sha256": "131fc606a3a205dd5788701d0b604ca0a3ba20b0b8d6c99cd37f4e2e6cfc94e4",
+      "size": 1183099,
+      "notes": "STARLIT UTILITY 1.2.4\n\n- When the other PC is signed in to a different Autodesk account than the model's, STARLIT now asks whether to continue instead of stopping the export.",
       "requires": {
         "runtime": "1.0.0"
       },
-      "signed_url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.11-u1.2.3/STARLIT-Utility-signed.zip",
-      "signed_sha256": "955208ff6ee8d74467dec1557b0bfa9057f16178fe08f61056aafe6ef5b73822",
-      "signed_size": 1214940
+      "signed_url": "https://github.com/mohamed148307/starlit/releases/download/parts-v2.0.11-u1.2.4/STARLIT-Utility-signed.zip",
+      "signed_sha256": "f2352b0f4256e6088b4d0368878cffad28e9d41f4ae1be0c87b664906e524992",
+      "signed_size": 1215226
     },
     "runtime": {
       "name": "STARLIT Python runtime",
